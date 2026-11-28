@@ -1,0 +1,33 @@
+div{
+    width: 300px;
+    height: 300px;
+    background: red;
+    animation: coloranimate;
+    animation-duration: 5s;
+    animation-timing-function: 5s;
+    animation-delay: 2s;
+    animation-iteration-count: infinite;
+    transition: 3s;
+}
+@keyframes coloranimate{
+    25%{
+        background: greenyellow;
+    }
+    50%{
+        background: blueviolet;
+        border-radius: 100%;
+        margin-left: 500px;
+        transform: scale(70%);
+        box-shadow: 5px 5px 10px #ccc;
+    }
+    75%{
+        background: aqua;
+    }
+    100%{
+        background: violet;
+        border-radius: 0px 0px 0px 0px;
+        margin-left: 0px;
+        transform: scale(100%);
+    }
+
+}

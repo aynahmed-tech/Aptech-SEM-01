@@ -1,0 +1,26 @@
+div{
+    width: 200px;
+    height: 200px;
+    background: pink;
+}
+    
+
+*{
+    --bg: red;
+    --bg-100: pink;
+    --size: 200px;
+    --font-size: 25px;
+}
+
+#div_1{
+
+    background: var(--bg);
+    width: var(--size);
+    height: var(--size);
+    font-size: var(--font-size);
+}
+#div_2{
+      background: var(--bg-100);
+      width: var(--size);
+      height: var(--size);
+}
