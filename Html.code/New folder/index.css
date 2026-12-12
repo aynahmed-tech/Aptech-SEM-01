@@ -1,0 +1,31 @@
+*{
+   margin: 0px;
+   padding: 0px;
+
+}
+.card
+{
+    width: 600px;
+    height: 600px;
+    background-color:red;
+    /* margin: 100px 0px 0px 100px; */
+    /* margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px; */
+    /* padding: 200px; */
+}
+.box
+{
+     widht: 50%;
+     height: 50%;
+     background-color:black;
+     border: 5px solid green;
+     border-redius: 50%;
+
+}
+/* .move
+
+{
+     margin-left:50%;
+} */
