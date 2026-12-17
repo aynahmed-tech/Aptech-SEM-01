@@ -1,0 +1,16 @@
+img{
+    max-width: 100%;
+    min-width: 300px;
+    min-height: 250px;
+    max-height: 500px;
+}
+h1{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.carousel-inner img{
+    max-width: 100%;
+    min-width: 300px;
+    min-height: 250px;
+    max-height: 500px;
+    
+}
